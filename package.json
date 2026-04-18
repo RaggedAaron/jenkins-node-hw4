@@ -1,0 +1,11 @@
+{
+	"name": "jenkins-node-hw4",
+	"version": "1.0.0",
+	"description": "Node.js project for Jenkins homework",
+	"main": "app.js",
+	"scripts": {
+	"build": "mkdir -p dist && cp app.js dist/app.js && echo Build complete > dist/build.txt",
+	"test": "echo \"No tests configured\""
+}
+}
+
